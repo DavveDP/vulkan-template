@@ -1,0 +1,8 @@
+#!/bin/bash
+
+ARGS="-g"
+SRC="main.c"
+LIBS="-L$VULKAN_SDK/lib -lm -lglfw3 -lvulkan"
+INCLUDE="-I$VULKAN_SDK/include"
+OUT="gui"
+clang $ARGS $SRC $INCLUDE $LIBS -o $OUT
